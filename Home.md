@@ -8,9 +8,8 @@ Welcome :
 
 Ce jeu invite les participants à reconstruire, coopérativement ou compétitivement, les grandes étapes de cette évolution technologique, sociale et politique. Chaque carte incarne un moment clé, un concept, une technique ou un logiciel qui a transformé notre rapport à la technologie, à la connaissance et au pouvoir collectif.
 
----
 
-* Objectifs du je**u
+*** Objectifs du jeu**
 
 - Comprendre les **dynamiques historiques** du libre et de l’open source
 - Explorer les tensions entre **coopération et appropriation**
