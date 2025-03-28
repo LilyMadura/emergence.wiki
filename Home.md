@@ -2,7 +2,7 @@ Bienvenue :
 
  Discovery P2P – Un jeu sur l’émergence du logiciel libre
 
-* Qu’est-ce que Discovery P2P ?**
+* Qu’est-ce que Discovery P2P ?
 
 **Discovery P2P** est un **jeu de cartes pédagogique et exploratoire**, inspiré du jeu *Discovery*, qui propose aux joueurs de revivre l’histoire fascinante de la **production pair-à-pair** et de l’**émergence des logiciels libres et open source**.
 
@@ -15,8 +15,6 @@ Ce jeu invite les participants à reconstruire, coopérativement ou compétitive
 - Explorer les tensions entre **coopération et appropriation**
 - Encourager l’**esprit critique** sur la technologie et les communs
 - Recréer des **trajectoires d’innovation collective**
-
----
 
 * Types de cartes
 
@@ -33,8 +31,6 @@ Chaque carte est accompagnée de :
 - Un extrait du corpus historique
 - Un contexte d’apparition
 - Des tags pour la mise en réseau
-
----
 
 * Mécanique du jeu
 
