@@ -1,4 +1,4 @@
-Welcome : 
+Bienvenue : 
 
  Discovery P2P – Un jeu sur l’émergence du logiciel libre
 
