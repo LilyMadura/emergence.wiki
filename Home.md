@@ -64,6 +64,24 @@ Ce jeu est conçu comme un **outil de médiation critique**, utilisable dans :
 
 Il allie rigueur historique, narration ludique, et enjeux contemporains.
 
+LEXIQUE : 
+
+
+| Terme             | Définition |
+|------------------|------------|
+| Logiciel libre | Un logiciel que l'on peut utiliser, étudier, modifier et redistribuer librement. Définition formalisée par la Free Software Foundation. |
+| Open source   | Approche qui met l’accent sur l’accès au code source, avec une visée plus pragmatique et industrielle que le logiciel libre. |
+| Copyleft | Mécanisme juridique (ex : licence GPL) qui oblige les versions dérivées d’un logiciel libre à rester elles-mêmes libres. |
+| Peer-to-peer (P2P) | Système d’échange direct entre utilisateurs sans serveur central, emblématique des logiques décentralisées. |
+| Hacking | Culture de la bidouille créative, du détournement technique et de la collaboration ouverte. Positivement connotée dans le monde du libre. |
+| Propriétaire  | Logiciel dont le code source est fermé et dont l’usage est restreint par une licence, souvent commerciale. |
+| Licence libre| Contrat légal qui garantit les libertés d’utilisation, de modification et de redistribution (ex : GPL, MIT, Apache). |
+| Fork | Scission d’un projet logiciel en deux branches distinctes, souvent liée à un désaccord technique ou politique. |
+| Commun | Ressource partagée, gouvernée collectivement par une communauté (ex : Wikipedia, Linux, etc.). |
+
+
+
+
 
 
 
